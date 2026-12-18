@@ -6,6 +6,12 @@
 
 **First install?** On the [latest desktop release](https://github.com/joshleong/vision-downloads/releases/latest), open **Assets**. Choose the file ending in `_universal.dmg` on Mac or `_x64-setup.exe` on Windows. On Mac, drag Vision into Applications. On Windows, run the installer.
 
+## Present the Airform Max CO₂ cycle
+
+[Download the CO₂ presentation](https://github.com/torotron/vision-study-downloads/releases/download/airform-co2-2026-12-18/Vision-CO2.zip). Unzip it and open **Vision-CO2.html** in a current WebGL 2 browser with graphics acceleration. Follow the compressor ramp in **States**, inspect the **Circuit** and **Brazed plates**, then choose **3D cycle** and drag to orbit. Select **Cooler** to highlight the air leaving the fans.
+
+This interactive study runs offline. The pressure and phase estimates are illustrative. The download does not install or update Vision.
+
 ## Explore the farm
 
 Extract **Vision-Team-Farm.zip**. Open **Vision-Team-Farm.html** in a browser with WebGL 2 and graphics acceleration. It runs offline. Choose **Orchard** to see the trees under the panels, or pick **SolarForm** or **Max** on the timeline to replay an installation. Click a machine name to follow it.
