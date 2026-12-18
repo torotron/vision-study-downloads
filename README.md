@@ -8,9 +8,9 @@
 
 ## Present the Airform Max CO₂ cycle
 
-[Download the CO₂ presentation](https://github.com/torotron/vision-study-downloads/releases/download/airform-co2-2026-12-18/Vision-CO2.zip). Unzip it and open **Vision-CO2.html** in a current WebGL 2 browser with graphics acceleration. Follow the compressor ramp in **States**, inspect the **Circuit** and **Brazed plates**, then choose **3D cycle** and drag to orbit. Select **Cooler** to highlight the air leaving the fans.
+[Download the CO₂ presentation](https://github.com/torotron/vision-study-downloads/releases/download/airform-co2-2026-12-18-r2/Vision-CO2.zip). Unzip it and open **Vision-CO2.html** in a current WebGL 2 browser with graphics acceleration. Follow the compressor ramp in **States**, inspect the **Circuit** and **Brazed plates**, then choose **3D cycle** and drag to orbit. Select **Cooler** to highlight the air leaving the fans.
 
-This interactive study runs offline. The pressure and phase estimates are illustrative. The download does not install or update Vision.
+[Download the 33-second video](https://github.com/torotron/vision-study-downloads/releases/download/airform-co2-2026-12-18/Vision-CO2.mp4) for playback without 3D support. This interactive study runs offline. The pressure and phase estimates are illustrative. The download does not install or update Vision.
 
 ## Explore the farm
 
